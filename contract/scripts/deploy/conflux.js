@@ -1,6 +1,6 @@
 /* eslint-disable prettier/prettier */
 require('dotenv').config();
-const { Conflux, Drip } = require("js-conflux-sdk");
+const { Conflux, Drip, format } = require("js-conflux-sdk");
 const { loadPrivateKey } = require('../../utils');
 
 const conflux = new Conflux({
@@ -18,6 +18,7 @@ function logReceipt (receipt, msg) {
 module.exports = {
   conflux,
   Drip,
+    format,
   account,
   logReceipt,
 };
